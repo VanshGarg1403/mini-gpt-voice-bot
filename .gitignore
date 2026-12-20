@@ -1,0 +1,22 @@
+# Other local scripts not included in this repo
+ELON_MUSK.py
+daddy.py
+
+# Personal data & chat history
+user_profile.txt
+conversations/
+
+# Large local offline Vosk model (68 MB)
+model/
+
+# Generated / leftover audio & temp files
+*.mp3
+*.wav
+
+# Python & OS files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store

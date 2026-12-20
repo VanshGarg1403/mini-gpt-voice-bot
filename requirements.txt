@@ -1,0 +1,7 @@
+ollama
+edge-tts
+gTTS
+SpeechRecognition
+PyAudio
+pynput
+vosk
